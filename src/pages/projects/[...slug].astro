@@ -20,10 +20,5 @@ const { Content } = await post.render();
 <BaseLayout {...post.data} image={post.slug + ".png"}>
   <Navbar client:load active="projects" />
 
-  <!-- {
-    post.data.projectLayout === "grid" ? (
-      <ProjectGrid project={post.data} client:visible />
-    ) : null
-  } -->
   <Content />
 </BaseLayout>

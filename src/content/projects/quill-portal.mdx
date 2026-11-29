@@ -1,0 +1,50 @@
+---
+name: 'Quill Portal'
+date: '2026-11-27'
+featured: true
+category: 'Web'
+
+thumbnail: '/src/assets/projects/quill-portal/thumbnail.png'
+projectUrl: 'https://portal.quill-learn.com'
+
+description: 'An ongoing multi-tenant learning and assessment platform for Quill Learning, delivered with NCC and UK university partners for international learners.'
+projectPageVersion: 'standard'
+tags:
+  - 'SvelteKit'
+  - 'Svelte 5'
+  - 'TypeScript'
+  - 'Tailwind CSS'
+  - 'ElysiaJS'
+  - 'Bun'
+  - 'PostgreSQL'
+  - 'Drizzle ORM'
+  - 'Better Auth'
+  - 'Azure'
+  - 'Turborepo'
+
+mainTags:
+  - 'SvelteKit'
+  - 'ElysiaJS'
+  - 'PostgreSQL'
+
+images:
+  - '/src/assets/projects/quill-portal/screenshot-1.png'
+  - '/src/assets/projects/quill-portal/screenshot-2.png'
+  - '/src/assets/projects/quill-portal/screenshot-3.png'
+---
+import ProjectStandard from "$components/ProjectPages/ProjectStandard.astro";
+
+<ProjectStandard project={frontmatter}>
+Quill Portal is an **ongoing production platform** built for **Quill Learning**, used by educational institutions and training providers to author courses, deliver learning journeys, run assessments, and monitor cohorts. It is delivered in partnership with **NCC** and three UK university partners — the **University of Lancashire**, **University of Greater Manchester**, and **University of Greenwich** — supporting OFQUAL-regulated degree pathways and internationally distributed learners. The platform is built as a **Turborepo** monorepo with a **SvelteKit / Svelte 5** frontend and an **ElysiaJS** API running on the **Bun** runtime with **PostgreSQL** and **Drizzle ORM**.
+
+The platform supports a broad assessment ecosystem, including multiple choice, gap fill, word formation, error correction, listening, reading comprehension, and writing tasks. Essay marking combines **Azure OpenAI** with a human-in-the-loop review step, while results feed real-time analytics and diagnostic feedback for learners and exam managers.
+
+Key implementation details:
+- **International delivery:** actively developed and maintained in production with NCC and its UK university partners, serving learners across the UK and overseas through OFQUAL-regulated degree pathways.
+- **B2B multi-tenancy:** organizations are isolated at the row level, with owner, admin, exam manager, and member roles plus free, starter, professional, and enterprise plans.
+- **Partner white-labeling:** each partner can apply its own colors, logos, and custom domains at runtime through semantic theme tokens, without fragmenting interaction behavior.
+- **Enterprise authentication:** Better Auth with Microsoft Entra ID, per-organization OIDC SSO, hashed API keys for machine-to-machine access, and audit logs.
+- **Learning model:** courses follow a Learn, Practice, Reflect structure with authoring, cohort management, AI Tutor readiness, and assessed mastery tracked as distinct signals.
+- **Accessibility and design system:** shadcn-svelte components, Tailwind CSS 4, Storybook documentation, and WCAG AA contrast, focus, keyboard, and semantic requirements.
+- **Cloud deployment:** containerized API on Azure Web Apps, frontend on Azure Static Web Apps, Azure PostgreSQL, Application Insights monitoring, and GitHub Actions CI/CD.
+</ProjectStandard>
