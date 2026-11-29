@@ -15,6 +15,7 @@ const projectImages = await Promise.all(
 );
 
 const aspectClass = project.aspect || "aspect-video";
+const imageCount = projectImages.length;
 
 function getYoutubeEmbedUrl(url: string) {
   if (!url) return "";
@@ -71,6 +72,9 @@ function getYoutubeEmbedUrl(url: string) {
               if (isMobileGrid) {
                  // Mobile images take 2/6 (33%), Landscape images take 3/6 (50%) - exactly 1.5x bigger!
                  spanClass = isLandscape ? 'sm:col-span-2 md:col-span-3' : 'sm:col-span-1 md:col-span-2';
+              } else if (imageCount === 3) {
+                 // Balanced 3-image layout: one wide hero shot followed by two side by side
+                 spanClass = i === 0 ? 'md:col-span-2' : 'md:col-span-1';
               }
 
               return (

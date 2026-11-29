@@ -9,7 +9,6 @@ import Hero from "$components/Hero/Hero.svelte";
 import { getFeaturedProjects } from "src/utils";
 import Footer from "$components/Footer.astro";
 import Navbar from "$components/Navigation/Navbar.svelte";
-import BlogLatest from "$components/Blog/BlogLatest.astro";
 
 const projects = await getFeaturedProjects();
 ---
@@ -24,8 +23,6 @@ const projects = await getFeaturedProjects();
   <Certifications client:visible />
 
   <Projects projects={projects} />
-
-  <!-- <BlogLatest /> -->
 
   <TechArsenal client:visible />
 

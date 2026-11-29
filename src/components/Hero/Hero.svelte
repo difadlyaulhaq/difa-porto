@@ -91,7 +91,7 @@
   <!-- Cutout Image Container (FLUSH TO BOTTOM EDGE OF HERO SECTION) -->
   <div class="absolute bottom-0 left-1/2 -translate-x-1/2 z-10 flex justify-center items-end pointer-events-none">
     <img 
-      src="/assets/difa-hero.png" 
+      src="/assets/difa-hero.webp" 
       alt="Difa Dlyaul Haq - Full-Stack Software Engineer" 
       class="h-[70vh] sm:h-[80vh] md:h-[86vh] lg:h-[92vh] w-auto max-w-none object-contain object-bottom filter contrast-[1.05] drop-shadow-[0_25px_45px_rgba(0,0,0,0.22)] transition-all duration-700 grayscale"
     />

@@ -1,0 +1,45 @@
+---
+name: 'Quill Learning Website'
+date: '2026-11-26'
+featured: true
+category: 'Web'
+
+thumbnail: '/src/assets/projects/quill-static-web/thumbnail.png'
+projectUrl: 'https://quill-learn.com'
+
+description: 'The public Quill Learning website and course catalog, built with SvelteKit 2, Svelte 5, and Tailwind CSS 4, and deployed on Azure Static Web Apps.'
+projectPageVersion: 'standard'
+tags:
+  - 'SvelteKit'
+  - 'Svelte 5'
+  - 'TypeScript'
+  - 'Tailwind CSS'
+  - 'Paraglide'
+  - 'NocoDB'
+  - 'Azure Static Web Apps'
+  - 'Playwright'
+
+mainTags:
+  - 'SvelteKit'
+  - 'Tailwind CSS'
+  - 'Azure'
+
+images:
+  - '/src/assets/projects/quill-static-web/screenshot-1.png'
+  - '/src/assets/projects/quill-static-web/screenshot-2.png'
+  - '/src/assets/projects/quill-static-web/screenshot-3.png'
+---
+import ProjectStandard from "$components/ProjectPages/ProjectStandard.astro";
+
+<ProjectStandard project={frontmatter}>
+The Quill Learning website is the public-facing marketing and course discovery platform for **Quill Learning**, an education technology company delivering digital assessment and qualification programs. It also presents the organization's international partner network, including **NCC** and UK universities such as the **University of Lancashire**, **University of Greater Manchester**, and **University of Greenwich**, with their OFQUAL-regulated degree pathways. Built with **SvelteKit 2**, **Svelte 5** (runes), **TypeScript**, and **Tailwind CSS 4**, the site is a statically rendered application deployed to **Azure Static Web Apps**.
+
+The site covers the full prospective-learner journey: programme and course catalog, university pathways, admission requirements and application forms, events, competitions, blog articles, promotions, study-now-pay-later options, and policy pages. A dedicated credential page lets learners verify issued digital credentials, while the blog, courses, events, and admission content are managed through **NocoDB** as a lightweight headless CMS.
+
+Key implementation details:
+- **Public-only architecture:** signed-in experiences such as the dashboard, assessments, practice, and credentials are delegated to Quill Portal, keeping the marketing site statically deployable and fast.
+- **Portal and LMS integration:** configurable links connect programme cards, sign-in, and legacy signed-in paths to either the existing LMS or the ITC organization catalog in Quill Portal.
+- **Internationalization:** Paraglide JS provides typed, build-time i18n messages with locale-aware routing.
+- **Integrations:** admission and event registration forms, LearnWorlds course data, and portal organization APIs power enrollment and lead flows.
+- **Quality and deployment:** Vitest unit tests, Playwright end-to-end tests, Storybook component documentation, oxlint/oxfmt, and GitHub Actions CI/CD pipelines for the dev and production Azure environments.
+</ProjectStandard>

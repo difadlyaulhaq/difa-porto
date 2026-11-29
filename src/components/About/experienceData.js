@@ -34,6 +34,28 @@ export const experiences = [
     type: 'work',
     image: elearningKomputerImg,
     logo: freelanceLogo,
+    title: 'Full-Stack Developer (Remote Contract Employment)',
+    role: 'Solvara Inter Technology',
+    period: 'Nov 2026 - Feb 2027',
+    location: 'Remote',
+     
+    highlights: [
+      "Developed and maintained full-stack web applications, ensuring high performance, responsiveness, and clean code architecture",
+      "Integrated external APIs and managed database operations to secure reliable system performance.",
+      "Collaborated directly with cross-functional roles including UI/UX designers, QA, and product managers/stakeholders.",
+      "Handled end-to-end feature delivery, debugging, testing, and deployment following software engineering best practices."
+    ],
+    skills: ['Next.js 15', 'Capacitor', 'Firebase', 'Tailwind CSS', 'Docker', 'Android'],
+    achievements: [
+      'Successfully delivered a secure, responsive, and cross-platform e-learning application.',
+      'Gained hands-on experience in native mobile app wrapping and content protection mechanisms.'
+    ]
+  },
+  {
+    id: 2,
+    type: 'work',
+    image: elearningKomputerImg,
+    logo: freelanceLogo,
     title: 'Software Developer (Independent Freelancer)',
     role: 'E-Learning Komputer',
     period: 'Jun 2026 - Aug 2026',
@@ -52,7 +74,7 @@ export const experiences = [
     ]
   },
   {
-    id: 2,
+    id: 3,
     type: 'work',
     image: alfajrImg,
     logo: alfajrLogo,
@@ -74,7 +96,7 @@ export const experiences = [
     ]
   },
   {
-    id: 3,
+    id: 4,
     type: 'education',
     image: [bangkitImg, bangkitImg2],
     logo: bangkitLogo,
@@ -96,7 +118,7 @@ export const experiences = [
     ]
   },
   {
-    id: 4,
+    id: 5,
     type: 'organization',
     image: [amccImg,amccImg2,amccImg3,amccImg4],
     logo: amccLogo,
@@ -118,7 +140,7 @@ export const experiences = [
     ]
   },
   {
-    id: 5,
+    id: 6,
     type: 'award',
     image: [competitionImg, competitionImg2, competitionImg3,competitionImg4,competitionImg5],
     logo: amikomLogo, // Placeholder
@@ -139,7 +161,7 @@ export const experiences = [
     ]
   },
   {
-    id: 6,
+    id: 7,
     type: 'education',
     image: campusImg,
     logo: amikomLogo,

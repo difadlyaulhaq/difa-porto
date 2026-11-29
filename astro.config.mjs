@@ -1,16 +1,15 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
-import { resolve } from "path";
+import { resolve } from "node:path";
 
 import tailwind from '@astrojs/tailwind';
 import mdx from '@astrojs/mdx';
 import svelte from '@astrojs/svelte';
-import react from '@astrojs/react';
 import { BASE, SITE } from './src/config';
 
 // https://astro.build/config
 export default defineConfig({
-  integrations: [tailwind(), mdx(), svelte(), react()],
+  integrations: [tailwind(), mdx(), svelte()],
   vite: {
     resolve: {
       alias: {
@@ -21,9 +20,6 @@ export default defineConfig({
         $content: resolve("./src/content"),
       },
     },
-    ssr: {
-      noExternal: ["gsap"],
-    }
   },
 
   site: SITE,

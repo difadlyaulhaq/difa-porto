@@ -8,11 +8,13 @@ export function cn(...inputs: ClassValue[]) {
 
 const prioritySlugs = [
   'sigap', 
-  'carigaya',
+  'quill-portal',
   'xai-credit-agent',
   'lora-roberta',
   'web-risk-content-analyzer',
   'alfajr-elearning',
+  'carigaya',
+  'quill-static-web',
   'meeting-in', 
   'digiri',
   'seamless-e-wallet',
