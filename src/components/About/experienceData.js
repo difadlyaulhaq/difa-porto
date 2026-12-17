@@ -36,7 +36,7 @@ export const experiences = [
     logo: freelanceLogo,
     title: 'Full-Stack Developer (Remote Contract Employment)',
     role: 'Solvara Inter Technology',
-    period: 'Nov 2026 - Feb 2027',
+    period: 'Jan 2026 - Nov 2026',
     location: 'Remote',
      
     highlights: [
