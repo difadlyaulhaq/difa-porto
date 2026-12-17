@@ -38,12 +38,13 @@ const sortProjects = (a: any, b: any) => {
 
 export const getFeaturedProjects = async () => {
   return (await getCollection("projects"))
-    .filter((project: any) => project.data.featured)
+    .filter((project: any) => project.data.featured && !project.data.hidden)
     .sort(sortProjects);
 };
 
 export const getProjects = async () => {
   return (await getCollection("projects"))
+    .filter((project: any) => !project.data.hidden)
     .sort(sortProjects);
 };
 
